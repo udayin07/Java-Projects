@@ -8,3 +8,9 @@ BaseCalculator.java	     [Converts numbers between bases]
 Plant.java	             [Manipulates the size of the plant by clicking a button]
 Target.java	             [Adds or removes outlines/targets]
 Main.java	               Entry point
+
+- Run
+  
+bash
+javac *.java
+java Main
